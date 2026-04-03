@@ -1,0 +1,386 @@
+english,japanese,corrected,exclude
+1D problems,1次元問題
+2D problems,2次元問題
+3D problems,3次元問題
+abrupt junction HBT,階段接合型HBT
+acceptor,アクセプター（電子受容体）
+acceptor level,アクセプター準位
+accumulation layer,蓄積層
+ambipolar transport,両極性輸送
+amorphous,非晶質
+anti-bonding state,反結合状態
+areal density,面密度
+attenuation,減衰
+Auger recombination,オージェ再結合
+avalanche breakdown,アバランシェ降伏
+avalanche photodiode,アバランシェフォトダイオード
+ballistic transport,弾道輸送
+band bending,バンド曲がり
+band diagram,バンドダイアグラム
+band formation,バンド形成
+band offset,バンド不連続
+band-to-band recombination,バンド間再結合
+bandgap,バンドギャップ（禁制帯（幅））
+bandgap narrowing,バンドギャップ狭窄
+bandpass filter,バンドパス（帯域通過）フィルタ
+bandstructure,バンド（帯）構造
+barrier height,障壁高さ
+barrier width,障壁幅
+base pushout,ベース押し出し（効果）
+base resistance,ベース抵抗
+base transit time,ベース走行時間
+base width modulation,ベース幅変調
+basis vectors,基底ベクトル
+BCC,体心立方格子
+BJT,バイポーラ接合トランジスタ
+black-body radiation,黒体放射
+Bloch theorem,ブロッホの定理
+body centered,体心
+Bohr atom model,ボーア原子模型
+bond orientation,結合配向
+bonding state,結合状態
+bound states,束縛状態
+boundary conditions,境界条件
+Bravais lattice,ブラべ格子
+Bravais lattice with a basis,基底付きブラべ格子
+Bravais lattices,ブラべ格子
+Bravais-Miller indices,ブラべ・ミラー指数
+Brillouin zone,ブリルアン帯（ゾーン）
+Brillouin zone viewer,
+built-in potential,内蔵電位
+bulk region,バルク領域
+capture coefficient,捕獲係数
+capture cross section,捕獲断面積
+carrier concentration,キャリア密度
+carrier density,キャリア密度
+centered difference,中心差分
+centered rectangular,面心長方格子
+charge control model,電荷制御モデル
+charge density,電荷密度
+charge neutrality,電荷中性
+classically allowed,古典的許容領域
+classically forbidden,古典的禁制領域
+closed system,閉鎖系
+collector,コレクタ
+collector transit time,コレクタ走行時間
+common base,ベース接地
+common emitter,エミッタ接地
+compound semiconductor,化合物半導体
+conductance,コンダクタンス
+conduction band,伝導帯
+conduction carrier,伝導担体（キャリア）
+conductivity,電気伝導率
+conductor,導体
+confinement,閉じ込め
+conservation law,保存則
+constant energy surfaces,等エネルギー面
+constitutive relations,構成関係式
+constructive interference,強め合い干渉
+continuity equation,連続の方程式
+continuity equations,連続の方程式
+control volume,制御体積
+cross sectional area,断面積
+crystal planes,結晶面
+crystal structure,結晶構造
+crystalline,結晶性
+crystalline materials,結晶性物質
+crystals,結晶
+cubic,立方
+cubic lattice,立方格子
+current crowding,電流集中
+current density,電流密度
+current gain,電流利得
+cutoff frequency,遮断周波数
+cyclotron resonance,サイクロトロン共鳴
+dangling bond,ダングリングボンド（未結合手）
+Debye length,デバイ長
+deep depletion,深い空乏
+degeneracy,縮退
+density of states,状態密度
+density of states effective mass,状態密度有効質量
+depletion approximation,空乏近似
+depletion region,空乏領域
+depletion width,空乏幅
+destructive interference,弱め合い干渉
+detailed balance,詳細釣り合い
+diamond lattice,ダイヤモンド格子
+dielectric,誘電体
+dielectric relaxation,誘電緩和
+dielectric trench,誘電体トレンチ
+diffusion,拡散
+diffusion approximation,拡散近似
+diffusion capacitance,拡散容量
+diffusion coefficient,拡散係数
+diffusion current,拡散電流
+diffusion length,拡散長
+diffusion velocity,拡散速度
+diode,ダイオード
+direct bandgap,直接バンドギャップ
+discrete energies,離散エネルギー
+discrete optical spectra,離散光学スペクトル
+discrete set,離散集合
+discretization,離散化
+donor,ドナー（電子供与体）
+donor level,ドナー準位
+dopant density,ドーパント密度
+doping,ドーピング（不純物添加）
+double barrier structure,二重障壁構造
+drift current,ドリフト電流
+drift-diffusion equation,ドリフト拡散方程式
+Drude model,ドルーデモデル
+Early voltage,アーリー電圧
+Ebers Moll model,エバース・モルモデル
+effective density of states,有効状態密度
+effective mass,有効質量
+effective mass tensor,有効質量テンソル
+eigenvalue problem,固有値問題
+Einstein relationship,Einsteinの関係（式）
+electron affinity,電子親和力
+electron hole,正孔（ホール）
+elemental semiconductor,元素半導体
+emitter,エミッタ
+energy bands,エネルギーバンド
+energy levels,エネルギー準位
+epitaxial layer,エピタキシャル層
+equillibrium statistical mechanics,平衡統計力学
+equipartition theorem,エネルギー等分配定理
+Esaki tunneling,江崎トンネル効果
+Escher tiling,エッシャータイリング
+excited state,励起状態
+exciton,励起子（エキシトン）
+exponential decay,指数関数的減衰
+extrinsic,外因性
+face centered,面心
+FCC,面心立方格子
+Fermi distribution,フェルミ分布
+Fermi level,フェルミ準位
+Fermi level pinning,フェルミ準位ピニング
+Fermi's Golden rule,フェルミの黄金律
+Fermi-Dirac statistics,フェルミ・ディラック統計
+finite difference,有限差分
+finite potential well,有限ポテンシャル井戸
+flat band voltage,フラットバンド電圧
+forward bias,順バイアス
+four-probe measurement,四端子測定（法）
+Fourier coefficients,フーリエ係数
+Fourier components,フーリエ成分
+Fourier expansion,フーリエ展開
+Fourier series,フーリエ級数
+Fourier transform,フーリエ変換
+free electron,自由電子
+freeze out,フリーズアウト
+frequency response,周波数応答
+gate oxide,ゲート酸化膜
+generation,生成
+generation rate,生成レート
+graded base,傾斜ベース
+graphene,グラフェン
+ground state,基底状態
+group velocity,群速度
+Gummel plot,ガンメルプロット
+Hall coefficient,ホール係数
+Hall effect,ホール効果
+Hamiltonian,ハミルトニアン
+HBT,ヘテロ接合バイポーラトランジスタ
+heavy hole,重い正孔
+heterojunction,ヘテロ接合
+heterostructures,ヘテロ構造
+hexagonal,六方
+hexagonal closed-packed,六方最密充填
+hexagonal lattice,六方格子
+high-level injection,高注入
+hole,正孔（ホール）
+homojunction,ホモ接合
+impact ionization,衝撃電離
+impurity,不純物
+indirect bandgap,間接バンドギャップ
+infinite potential well,無限ポテンシャル井戸
+injection efficiency,注入効率
+integer,整数
+integrated circuit,集積回路
+inter-valley transfer,谷間遷移
+intercepts,切片
+interdigitated,櫛（くし）形
+Interface roughness,界面あらさ
+interface states,界面準位
+interface traps,界面トラップ
+intrinsic carrier concentration,真性キャリア密度
+inversion layer,反転層
+inversion symmetry,反転対称性
+ionized impurity,イオン化不純物
+ionized impurity scattering,イオン化不純物散乱
+junction capacitance,接合容量
+k-lattice,k格子
+Kepler tiling,ケプラータイリング
+Kirk effect,カーク効果
+Kronig-Penney model,クロニッヒ・ペニーモデル
+large signal,大信号
+large signal response,大信号応答
+lattice constant,格子定数
+lattice mismatch,格子不整合
+law of mass action,質量作用の法則
+leakage current,リーク電流
+light absorption,光吸収
+light emission,発光
+light emission/absorption,発光，光吸収
+light hole,軽い正孔
+local equilibrium,局所平衡
+long-range order,長距離秩序
+Lorentzian decay,ローレンツ型減衰
+low-level injection,低注入
+majority carrier,多数キャリア
+Matthiessen Rule,マティーセンの法則
+mean free path,平均自由行程
+Mesa HBT,メサ型HBT
+metal contact,金属コンタクト
+mid-gap traps,ミッドギャップトラップ
+Miller index,ミラー指数
+Miller indices,ミラー指数
+minority carrier,少数キャリア
+minority carrier lifetime,少数キャリア寿命
+minority carrier transport,少数キャリア輸送
+mobility,移動度
+mobility enhancement,移動度向上
+monoclinic,単斜
+Moore's law,ムーアの法則
+MOS,MOS（金属酸化膜半導体）
+MOScap,MOSコンデンサ
+MOSFET,MOS電界効果トランジスタ
+nanotechnology,ナノテクノロジー
+non-Bravais lattice,非ブラべ格子
+non-equilibrium,非平衡
+non-idealities,非理想現象
+Non-Equilibrium Green Functions,非平衡グリーン関数
+number density,数密度
+oblique,斜方格子
+Occupation of States,状態の占有
+ohmic contact,オーミック接触（コンタクト）
+open system,開放系
+orthorhombic,斜方
+orthorobmic,斜方,orthorhombic
+p-n junction,pn接合
+packing density,充填率
+particle in a box,箱の中の粒子
+partition function,分配関数
+Pauli exclusion principle,パウリの排他原理
+Penrose tiles,ペンローズタイル
+periodic boundary condition,周期境界条件
+periodic function,周期関数
+periodic potentials,周期ポテンシャル
+periodic structure,周期構造
+phase factor,位相因子
+phonon,フォノン
+phonon scattering,フォノン散乱
+photoelectric effect,光電効果
+physical coordinate space,物理座標空間
+plane waves,平面波
+PN junction,pn接合
+Poisson equation,ポアソン方程式
+poly-crystalline,多結晶
+polyacetylene,ポリアセチレン
+polysilicon,ポリ（多結晶）シリコン
+polysilicon emitter,ポリシリコンエミッタ
+potential profile,ポテンシャルプロファイル
+potential well,ポテンシャル井戸
+primitive,基本
+primitve,基本,primitive
+primitive Bravais lattice vectors,基本ブラべ格子ベクトル
+primitive cell,基本単位胞
+propagating waves,伝搬波
+punch-through,パンチスルー
+quantum mechanics,量子力学
+quasi-bound state,準束縛状態
+quasi-Fermi level,擬フェルミ準位
+real space,実空間
+reciprocal lattice,逆格子
+reciprocal lattice recipe,
+reciprocal space,逆格子空間
+reciprocal space basis,逆格子空間基底
+reciprocal spaces,逆格子空間
+recombination,再結合
+recombination rate,再結合レート
+rectangular,長方格子
+rectifying contact,整流接触（コンタクト）
+reflection coefficient,反射係数
+reflection probability,反射確率
+relaxation time,緩和時間
+residence time,滞在時間
+resistivity,抵抗率
+resonance,共鳴
+resonance energy,共鳴エネルギー
+resonance lifetime,共鳴寿命
+resonance width,共鳴幅
+resonant tunneling,共鳴トンネル効果
+reverse bias,逆バイアス
+rhombohedral,菱面体
+rock-salt,岩塩構造
+scattering,散乱
+scattering matrix,散乱行列
+scattering time,散乱時間
+Schottky diode,ショットキーダイオード
+Schrödinger equation,シュレーディンガー方程式
+semi-insulating substrate,半絶縁性基板
+semiconductor,半導体
+series resistance,直列抵抗
+Shockley-Read-Hall,ショックレー・リード・ホール
+short channel effect,短チャネル効果
+simple cubic,単純立方（格子）
+single barrier,単一障壁
+small signal,小信号
+small signal response,小信号応答
+solar cell,太陽電池
+solid state devices,固体素子（デバイス）
+solution strategy,解法戦略
+space charge,空間電荷
+split-off band,スピン軌道分裂バンド
+square,正方
+square lattice,正方格子
+standing waves,定在波
+steady state,定常状態
+subthreshold swing,サブスレッショルドスイング
+superlattice,超格子
+surface potential,表面電位
+surface recombination,表面再結合
+surface recombination velocity,表面再結合速度
+surface reconstruction,表面再構成
+surface states,表面準位
+tetragonal,正方
+tetragonal BC,正方体心
+tetragonal body centered,正方体心
+tetragonal face centered,正方面心
+tetragonal FC,正方面心
+tetrahedral structure,四面体構造
+thermal velocity,熱速度
+thermionic emission,熱電子放出
+threshold voltage,しきい値電圧
+tight-binding,強結合（法）
+transfer matrix,伝達行列
+transfer matrix method,伝達行列法
+transient,過渡応答
+transistor,トランジスタ
+transmission coefficient,透過係数
+transmission peak,透過ピーク
+transport equation,輸送方程式
+transport equations,輸送方程式
+triclinic,三斜
+tridiagonal matrix,三重対角行列
+tunneling,トンネル効果
+tunneling probability,トンネル確率
+uniaxial strain,一軸ひずみ
+uniaxial tensile strain,一軸引張ひずみ
+unit cell,単位胞
+unit cell in reciprocal space,逆空間の単位包
+unity transmission,完全透過
+vacuum level,真空準位
+valence band,価電子帯
+velocity overshoot,速度オーバーシュート
+velocity saturation,速度飽和
+wave function,波動関数
+wave packet,波束
+wave-particle duality,波動粒子二重性
+well region,井戸領域
+Wigner Seitz algorithm,ウィグナー・ザイツ法
+Wigner-Seitz primitive cell,ウィグナー・ザイツ基本胞
+work function,仕事関数
+Zener tunneling,ツェナートンネル効果
+zinc-blende,閃亜鉛（せんあえん）鉱構造

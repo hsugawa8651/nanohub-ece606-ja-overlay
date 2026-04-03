@@ -1,0 +1,26 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+
+# Source PDFs (downloaded from nanohub.org)
+src/
+
+# AI tools
+.claude/
+.cursor/
+.copilot/
+.github/copilot/
+.aider*
+.codeium/
+.continue/
+.tabnine/
+.windsurf/
+.cody/
+
+# Editor / IDE
+.vscode/
+*.swp
+*~

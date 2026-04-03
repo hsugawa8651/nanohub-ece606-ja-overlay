@@ -1,0 +1,30 @@
+{
+  "title": "nanohub-ece606-ja-overlay",
+  "description": "Japanese terminology overlay for Purdue ECE 606 Solid State Devices I lecture slides by Prof. Gerhard Klimeck, hosted on nanoHUB.org.",
+  "creators": [
+    {
+      "name": "Sugawara, Hiroharu",
+      "affiliation": "Tokyo Metropolitan University",
+      "orcid": "0000-0002-0071-2396"
+    }
+  ],
+  "license": {
+    "id": "CC-BY-NC-SA-4.0"
+  },
+  "keywords": [
+    "semiconductor",
+    "solid-state devices",
+    "japanese",
+    "education",
+    "nanohub"
+  ],
+  "upload_type": "dataset",
+  "access_right": "open",
+  "related_identifiers": [
+    {
+      "identifier": "https://nanohub.org/courses/ECE606",
+      "relation": "isDerivedFrom",
+      "scheme": "url"
+    }
+  ]
+}

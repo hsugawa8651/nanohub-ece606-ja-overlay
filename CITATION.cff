@@ -1,0 +1,23 @@
+cff-version: 1.2.0
+title: "nanohub-ece606-ja-overlay"
+message: "If you use this work, please cite it using the metadata from this file."
+type: dataset
+version: 1.0.0
+date-released: "2026-04-03"
+license: CC-BY-NC-SA-4.0
+authors:
+  - family-names: Sugawara
+    given-names: Hiroharu
+    email: hsugawa@tmu.ac.jp
+    orcid: "https://orcid.org/0000-0002-0071-2396"
+    affiliation: Tokyo Metropolitan University
+repository-code: "https://github.com/hsugawa8651/nanohub-ece606-ja-overlay"
+abstract: >-
+  Japanese terminology overlay for Purdue ECE 606 Solid State Devices I
+  lecture slides by Prof. Gerhard Klimeck, hosted on nanoHUB.org.
+keywords:
+  - semiconductor
+  - solid-state-devices
+  - japanese
+  - education
+  - nanohub
