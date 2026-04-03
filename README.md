@@ -21,7 +21,7 @@ The overlay is generated automatically from a glossary CSV using a Python script
 
 | Path | Description |
 |------|-------------|
-| `ja-overlay/` | 115 annotated PDF files (Sections S01–S32) |
+| `ja-overlay/` | 114 annotated PDF files (Sections S01–S32) |
 | `ja-glossary.csv` | English–Japanese glossary (~380 terms; subject to additions and corrections) |
 | `overlay_terms_v3.py` | Overlay generation script (Python 3 + PyMuPDF) |
 | `WORKFLOW.md` | Full workflow documentation |

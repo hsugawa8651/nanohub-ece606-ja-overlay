@@ -11,6 +11,7 @@ authors:
     email: hsugawa@tmu.ac.jp
     orcid: "https://orcid.org/0000-0002-0071-2396"
     affiliation: Tokyo Metropolitan University
+doi: "10.5281/zenodo.19399274"
 repository-code: "https://github.com/hsugawa8651/nanohub-ece606-ja-overlay"
 abstract: >-
   Japanese terminology overlay for Purdue ECE 606 Solid State Devices I
