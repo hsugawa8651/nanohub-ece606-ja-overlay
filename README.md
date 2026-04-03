@@ -1,5 +1,7 @@
 # nanohub-ece606-ja-overlay
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19399274.svg)](https://doi.org/10.5281/zenodo.19399274)
+
 Japanese terminology overlay for the Purdue ECE606 "Solid State Devices" lecture slides by Prof. Gerhard Klimeck.
 
 ## What is this?
